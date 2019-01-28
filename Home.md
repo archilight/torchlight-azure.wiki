@@ -3,7 +3,7 @@
 This is an extension of [Archi](https://www.archimatetool.com) that enable Azure diagrams to be drawn as if they are Archimate models.
 
 The plug has added an Azure overlay on existing Archimate technology layers as follows:
-![torchlight-azure-elements](https://raw.githubusercontent.com/archilight/torchlight-azure/master/Images/elements.JPG)
+![torchlight-azure-elements](https://github.com/archilight/torchlight-azure/blob/master/Images/elements.jpg)
 
 To use:
 1. Just create regular Archi views
